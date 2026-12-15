@@ -1,0 +1,13 @@
+# secrets / personal settings
+.env
+context.txt
+# runtime state
+audioflow.log
+.gemini_model
+.gemini_quota
+.display_geometry
+__pycache__/
+*.pyc
+# user's own code goes here, not into the repo
+workspace/*
+!workspace/.gitkeep

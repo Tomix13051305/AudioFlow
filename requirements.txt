@@ -1,0 +1,10 @@
+SpeechRecognition>=3.10
+anthropic>=0.40
+python-dotenv>=1.0
+PyAudio>=0.2.14; sys_platform != "win32"
+sounddevice>=0.4
+audioop-lts; python_version >= "3.13"
+PyAudioWPatch>=0.2.12; sys_platform == "win32"
+pywin32>=306; sys_platform == "win32"
+keyboard>=0.13; sys_platform == "win32"
+screeninfo>=0.8
