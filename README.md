@@ -280,7 +280,7 @@ Do not include API keys, passwords, private source code, or sensitive files in w
 
 ## Responsible Use
 
-AudioFlow is a voice-assisted project analysis tool. If you use it during an interview or examination, follow the rules of the institution or interviewer. Do not use it to bypass permitted testing conditions or academic integrity requirements.
+AudioFlow is a voice-assisted project analysis tool. If you use it during an interview or examination)), follow the rules of the institution or interviewer. Do not use it to bypass permitted testing conditions or academic integrity requirements.
 
 ## License
 
